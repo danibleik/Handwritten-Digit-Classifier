@@ -1,0 +1,16 @@
+{
+  "best_model": "SVM (RBF kernel)",
+  "best_params": {
+    "C": 1,
+    "gamma": 0.001
+  },
+  "cv_accuracy": {
+    "Logistic regression": 0.968,
+    "Random forest": 0.9749,
+    "SVM (RBF kernel)": 0.9903
+  },
+  "test_accuracy": 0.9889,
+  "test_macro_f1": 0.9888,
+  "test_images": 360,
+  "test_mistakes": 4
+}
